@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6q0280/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 超宗慧方禪師語錄（黃龍四家錄第四）
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X69/X69n1345.xml
+    old_id: X69n1345
+hash: sha256:67d68061bd3206c1ee8aaa5a9e131fab21226421c9fe40330ac7e57f310fd31c
