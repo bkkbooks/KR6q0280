@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0280_000.yaml, hash: 'sha256:67d68061bd3206c1ee8aaa5a9e131fab21226421c9fe40330ac7e57f310fd31c'}
-  - {seq: 1, filename: KR6q0280_001.yaml, hash: 'sha256:d10e39f113cf05cd14d29d3453e9f6d119c4a4e7412a0562e8089b473a408a11'}
+  - {seq: 1, filename: KR6q0280_001.yaml, hash: 'sha256:fdcfd345e7a67436303eab76b847380538bc0a25ffdce553720773591e85a5ed'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6q0280_001.markers.yaml, hash: 'sha256:404dc1e27c23890b9749903bf01622fc4cd2a75a945522a0326e2a0d14ab82a8'}
+  - {seq: 0, role: markers, filename: assets/KR6q0280_000.markers.yaml, hash: 'sha256:ebd47feceb76bf0da942138a4994a72097c915c2ca697aa5ac8193b5df8f3652'}
+  - {seq: 1, role: markers, filename: assets/KR6q0280_001.markers.yaml, hash: 'sha256:3b9cd2708df38866054eddcba3ae8be3d0b28b63b410adaaada4b7e9650ae793'}
 table_of_contents:
 - ref:
     seq: 1
@@ -246,7 +247,4 @@ table_of_contents:
   label: 禪人寫余真求贊
   type: mulu
   level: 1
-hash: sha256:2ad6a8bf64169d3940fba56e3977e904272633a6e6c2b20a1e11072579edc3b4
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:d702bac903cd04a0ae6d5b429d9872a612e3efc24af574048cb3c459029d5508
