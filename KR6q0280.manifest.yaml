@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6q0280/v1
 canonical_location: https://kanripo.org/bkk/KR6q0280/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 超宗慧方禪師語錄（黃龍四家錄第四）
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6q0280_000.yaml, hash: 'sha256:67d68061bd3206c1ee8aaa5a9e131fab21226421c9fe40330ac7e57f310fd31c'}
-  - {seq: 1, filename: KR6q0280_001.yaml, hash: 'sha256:fdcfd345e7a67436303eab76b847380538bc0a25ffdce553720773591e85a5ed'}
+  - {seq: 1, filename: KR6q0280_001.yaml, hash: 'sha256:91faba69b6eebceda82dab488802bd39e4debc722b63d55c882052970f36907a'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6q0280_000.markers.yaml, hash: 'sha256:ebd47feceb76bf0da942138a4994a72097c915c2ca697aa5ac8193b5df8f3652'}
-  - {seq: 1, role: markers, filename: assets/KR6q0280_001.markers.yaml, hash: 'sha256:3b9cd2708df38866054eddcba3ae8be3d0b28b63b410adaaada4b7e9650ae793'}
+  - {seq: 1, role: markers, filename: assets/KR6q0280_001.markers.yaml, hash: 'sha256:2e57c08dc79bb1e3fa23a2f6a129e6d2ff0aea57fc90860f76ca3cdfddf322c1'}
 table_of_contents:
 - ref:
     seq: 1
@@ -247,4 +247,7 @@ table_of_contents:
   label: 禪人寫余真求贊
   type: mulu
   level: 1
-hash: sha256:d702bac903cd04a0ae6d5b429d9872a612e3efc24af574048cb3c459029d5508
+hash: sha256:3fd3c59f60af358260ddb36a5a2e037c8c1d0ebc493d1e5e5c786b04ff8a9414
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
